@@ -1,0 +1,31 @@
+{
+  "site": "lobpadelretreats",
+  "originalUrl": "https://lobpadelretreats.com/",
+  "originalDomain": "lobpadelretreats.com",
+  "siteType": "single-page",
+  "industry": "sport-retreat",
+  "autoDeploy": false,
+  "homePageLocked": false,
+  "fonts": { "logoFont": "Futura (logo outlines) -> Jost (open-source Futura cut)", "allowed": ["Jost"], "maxFamilies": 1 },
+  "colours": { "brand": ["#A3583A", "#F6F3F0"], "maxBrandColours": 2 },
+  "header": { "behaviour": "sticky", "navMinPx": 16 },
+  "layout": {
+    "maxSideMarginPx": 64, "maxSectionPaddingPx": 96, "maxFooterVh": 0.4,
+    "footerFitsWithLastSection": true, "sectionsFitOneScreen": "single-page", "exemptSelectors": []
+  },
+  "content": { "copy": "short", "allowEyebrows": false, "allowNumberLabels": false },
+  "motion": { "scrollAnimations": "rich", "allowPinnedSections": false, "allowCursorEffects": false, "heroVideoControls": false },
+  "images": { "allowGeneratedImages": false },
+  "design": {
+    "primary": "#4 Swiss / International Typographic Style",
+    "supporting": ["#13 Contemporary Editorial"],
+    "layout": ["#62 Asymmetric Grid", "#65 Immersive Full-Screen"],
+    "interaction": ["#59 Kinetic Typography", "#72 Scroll-Triggered Animation"]
+  },
+  "notes": [
+    "User: gaps/spacing between elements must not exceed 5px; sections edge to edge.",
+    "User: no play/pause buttons, no slide numbers.",
+    "Single page with sticky header; each section one screen under the header.",
+    "Concept: page is a clay court - 5px cream court lines between tiles."
+  ]
+}

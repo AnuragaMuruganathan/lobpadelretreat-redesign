@@ -1,0 +1,13 @@
+{
+  "site": "lobpadelretreats",
+  "industry": "sport-retreat",
+  "style": { "primary": "#4 Swiss / International Typographic Style", "supporting": ["#13 Contemporary Editorial"], "layout": ["#62 Asymmetric Grid", "#65 Immersive Full-Screen"], "interaction": ["#59 Kinetic Typography", "#72 Scroll-Triggered Animation"] },
+  "fonts": ["Jost"],
+  "palette": ["#A3583A", "#F6F3F0"],
+  "hero": "clay-court bento: giant kinetic headline on terracotta tile with court-line service box, portrait padel video tile, two stacked photo tiles, 5px cream court lines",
+  "sections": ["court bento hero", "six-panel expanding experience strip", "story tab switcher (dream/journey/story)", "retreat levels chip board + no-dates tile", "join steps switcher with tall photo", "corporate packages twin tiles", "community scrub-reveal statement over photo + partner logo marquee", "charity mosaic with two org tiles", "contact form tile + photo", "compact clay footer"],
+  "motifs": ["padel court lines (service box, net line) drawn as 5px cream gutters", "logo ball seam curve"],
+  "components": ["CourtGrid", "ExperienceStrip", "StoryTabs", "StepSwitcher", "PartnerMarquee", "ScrubStatement"],
+  "header": "sticky cream bar, clay logo badge left, menu centre, WhatsApp call button right",
+  "footer": "compact clay bar: white logo, menu, socials, terms"
+}
